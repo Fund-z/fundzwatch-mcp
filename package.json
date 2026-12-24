@@ -2,7 +2,7 @@
   "name": "@fundzwatch/mcp-server",
   "version": "1.2.4",
   "mcpName": "io.github.Fund-z/fundzwatch",
-  "description": "MCP server for FundzWatch.ai — real-time business-event intelligence for AI agents: 14 tools, 7 needing no key and no signup, covering funding & exec moves, funded-and-hiring cohorts, UCC refinancing windows, and Form 5500 benefit-plan signals",
+  "description": "Fundz MCP server. Fundz is verified event intelligence on companies: funding rounds, executive moves, UCC refinancing windows, Form 5500 benefit plans, scored leads and watchlists. 7 of 14 tools need no API key.",
   "main": "dist/index.js",
   "bin": {
     "fundzwatch-mcp": "./dist/index.js"
@@ -49,7 +49,7 @@
     "type": "git",
     "url": "https://github.com/Fund-z/fundzwatch-mcp"
   },
-  "homepage": "https://fundzwatch.ai",
+  "homepage": "https://www.fundz.net",
   "bugs": {
     "url": "https://github.com/Fund-z/fundzwatch-mcp/issues"
   },

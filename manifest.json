@@ -1,17 +1,17 @@
 {
   "manifest_version": "0.2",
   "name": "fundzwatch-mcp",
-  "display_name": "FundzWatch",
+  "display_name": "Fundz",
   "version": "1.2.4",
-  "description": "Real-time business event intelligence for AI agents — AI-scored leads, funding events, refinancing windows (UCC), stacked borrowers, benefit-plan renewals, and watchlists from FundzWatch.ai",
-  "long_description": "FundzWatch gives AI agents real-time access to verified business events: funding rounds, executive moves, acquisitions, and AI-scored leads matched to your ideal customer profile. SEVEN of the 14 tools need no key, no signup and no account — Funded & Hiring Now, UCC Refinancing Windows (Renewal Radar), Stacked Borrowers, Benefit Plans in Play (Form 5500), Money in Motion, and the who-finances-whom Lender and Broker Directories — cross-dataset cohorts no single-source lookup can reproduce, re-scored daily, every row carrying the Fundz page that supports it. AI-scored leads, watchlists and full event feeds require a Fundz Pro or Strategic seat: https://www.fundz.net/pricing.",
+  "description": "Fundz is verified event intelligence on companies: funding rounds, executive moves, UCC refinancing windows, Form 5500 benefit plans, scored leads and watchlists. 7 of 14 tools need no API key.",
+  "long_description": "Fundz gives AI agents verified business events: funding rounds, executive moves, acquisitions, and scored leads matched to who you sell to. Seven of the 14 tools need no key, no signup and no account: Funded & Hiring Now, UCC Refinancing Windows (Renewal Radar), Stacked Borrowers, Benefit Plans in Play (Form 5500), Money in Motion, and the Lender and Broker Directories. They are re-scored daily, and every row carries the Fundz page that supports it. Scored leads, watchlists and full event feeds require a Fundz Pro or Strategic plan: https://www.fundz.net/pricing. Formerly listed as FundzWatch.",
   "author": {
     "name": "Fundz Inc.",
     "email": "john@fundz.net",
-    "url": "https://fundzwatch.ai"
+    "url": "https://www.fundz.net"
   },
-  "homepage": "https://fundzwatch.ai",
-  "documentation": "https://fundzwatch.ai/docs",
+  "homepage": "https://www.fundz.net",
+  "documentation": "https://app.fundz.net/knowledge/api-references",
   "repository": {
     "type": "git",
     "url": "https://github.com/Fund-z/fundzwatch-mcp"
@@ -40,8 +40,8 @@
   "user_config": {
     "api_key": {
       "type": "string",
-      "title": "FundzWatch API Key",
-      "description": "Your FundzWatch API key (optional). 7 of the 14 tools work with no key and no signup. Keyed tools require a Fundz Pro or Strategic seat: https://www.fundz.net/pricing",
+      "title": "Fundz API Key",
+      "description": "Your Fundz API key (optional). 7 of the 14 tools work with no key and no signup. Keyed tools require a Fundz Pro or Strategic plan: https://www.fundz.net/pricing",
       "sensitive": true,
       "required": false
     }
@@ -170,7 +170,7 @@
     },
     {
       "name": "get_usage",
-      "description": "Check your FundzWatch API usage: calls made, limits, current tier",
+      "description": "Check your Fundz API usage: calls made, limits, current tier",
       "inputSchema": {
         "type": "object",
         "properties": {}

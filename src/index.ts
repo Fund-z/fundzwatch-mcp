@@ -220,7 +220,7 @@ server.setRequestHandler(ListToolsRequestSchema, async () => ({
     },
     {
       name: "get_usage",
-      description: "Check your FundzWatch API usage: calls made, limits, current tier.",
+      description: "Check your Fundz API usage: calls made, limits, current tier.",
       inputSchema: { type: "object" as const, properties: {} },
     },
     {
@@ -475,7 +475,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
       case "get_usage": {
         const data = await apiRequest("GET", "/usage");
         const text =
-          `FundzWatch Usage (${data.current_period}):\n\n` +
+          `Fundz Usage (${data.current_period}):\n\n` +
           `Tier: ${data.tier}\n` +
           `API Calls: ${data.api_calls_used} / ${data.limits.api_calls_monthly}\n` +
           `AI Score Calls: ${data.ai_score_calls_used} / ${data.limits.ai_score_calls_monthly}\n` +
@@ -601,7 +601,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("FundzWatch MCP server running on stdio");
+  console.error("Fundz MCP server running on stdio");
 }
 
 main().catch((error) => {

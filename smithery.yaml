@@ -11,10 +11,10 @@ startCommand:
     properties:
       fundzwatchApiKey:
         type: string
-        title: FundzWatch API Key (optional)
+        title: Fundz API Key (optional)
         description: >-
-          Optional. 7 of the 14 tools work with no key and no signup. AI-scored leads,
-          watchlists and full event feeds require a Fundz Pro or Strategic seat:
+          Optional. 7 of the 14 tools work with no key and no signup. Scored leads,
+          watchlists and full event feeds require a Fundz Pro or Strategic plan:
           https://www.fundz.net/pricing
   commandFunction: |-
     (config) => ({

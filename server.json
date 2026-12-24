@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Fund-z/fundzwatch",
   "description": "Funding rounds, exec moves, UCC liens and Form 5500 plans. 7 tools need no API key.",
-  "version": "1.2.5",
+  "version": "1.2.6",
   "repository": {
     "url": "https://github.com/Fund-z/fundzwatch-mcp",
     "source": "github"
@@ -20,7 +20,7 @@
       "environmentVariables": [
         {
           "name": "FUNDZWATCH_API_KEY",
-          "description": "FundzWatch API key (optional — 7 of 14 tools work with no key and no signup). Keyed tools require a Fundz Pro or Strategic seat: https://www.fundz.net/pricing",
+          "description": "Fundz API key (optional: 7 of 14 tools work with no key and no signup). Keyed tools require a Fundz Pro or Strategic plan: https://www.fundz.net/pricing",
           "isRequired": false,
           "isSecret": true
         }
